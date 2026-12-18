@@ -77,7 +77,7 @@ I'm an aspiring **Java Full Stack Developer** passionate about building web appl
 
 ### 🤝 Connect With Me
 
-- LinkedIn: [Connect with me](https://www.linkedin.com/in/kattamuri-pavan-kumar-99397a277)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/venkata-nageswara-pavan-kumar-kattamuri-99397a277/)
 - GitHub: [pavan-kattamuri123](https://github.com/pavan-kattamuri123)
 
 ---
