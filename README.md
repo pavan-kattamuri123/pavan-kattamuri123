@@ -56,10 +56,28 @@ I'm an aspiring **Java Full Stack Developer** passionate about building web appl
 - Detects network intrusions and suspicious activities.
 - Technologies: Python, Flask, Machine Learning, MongoDB, Scapy.
 
-**2. MarketNest – MERN Fashion Marketplace**
-- Full-stack fashion marketplace application.
-- Includes authentication, product management, and shopping features.
-- Technologies: React.js, Node.js, Express.js, MongoDB, AWS S3.
+**2. Nested POC – Movie Ticket Booking System**
+- Implemented using nested if-else statements.
+- Age eligibility verification.
+- Movie type selection (3D / Normal).
+- Payment method selection (Cash / Card).
+- Ticket price calculation.
+- Technologies Used :
+      - Java
+      - Core Java
+      - Conditional Statements
+
+**3.  Switch POC – ATM Banking System**
+- Implemented using switch-case statements.
+- Balance inquiry.
+- Deposit money.
+- Withdraw money.
+- Mini statement.
+- Exit option.
+- Technologies Used :
+      - Java
+      - Core Java
+      - Switch-case
 
 ---
 
